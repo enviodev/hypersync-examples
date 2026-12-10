@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@envio-dev/hypersync-client": "^1.4.0",
+    "@envio-dev/hypersync-client": "^1.5.0",
     "viem": "^2.9.6"
   },
   "type": "module"

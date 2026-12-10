@@ -11,7 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@envio-dev/hypersync-client": "^1.4.0"
+    "@envio-dev/hypersync-client": "^1.5.0"
   },
   "type": "module"
 }

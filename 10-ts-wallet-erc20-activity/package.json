@@ -15,7 +15,7 @@
     "typescript": "^4.5.4"
   },
   "dependencies": {
-    "@envio-dev/hypersync-client": "^1.4.0",
+    "@envio-dev/hypersync-client": "^1.5.0",
     "ts-node": "^10.9.2"
   }
 }
