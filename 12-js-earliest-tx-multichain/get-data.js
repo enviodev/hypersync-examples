@@ -1,8 +1,4 @@
-import {
-  HypersyncClient,
-  BlockField,
-  TransactionField,
-} from "@envio-dev/hypersync-client";
+import { HypersyncClient } from "@envio-dev/hypersync-client";
 
 const apiToken = process.env.ENVIO_API_TOKEN;
 if (!apiToken) {
@@ -86,8 +82,8 @@ async function queryChain(chain) {
       toBlock,
       transactions: [{ from: [TARGET_ADDRESS] }, { to: [TARGET_ADDRESS] }],
       fieldSelection: {
-        block: [BlockField.Number, BlockField.Timestamp],
-        transaction: [TransactionField.Hash],
+        block: ["Number", "Timestamp"],
+        transaction: ["Hash"],
       },
       maxNumTransactions: 1,
     };
