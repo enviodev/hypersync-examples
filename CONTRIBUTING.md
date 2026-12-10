@@ -27,3 +27,5 @@ An example should teach one clear HyperSync idea and finish with an output a dev
 ## Verification
 
 Run language checks locally. Network examples should use small defaults so a maintainer can smoke-test them with a normal API token.
+
+To smoke-test the JavaScript and TypeScript examples against the live API, export `ENVIO_API_TOKEN` and run `scripts/smoke-js.sh` (or `scripts/smoke-js.sh 16 26` for a few). An example passes if `npm start` exits 0 within the time limit.
